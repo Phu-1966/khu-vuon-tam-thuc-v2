@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#eee8dc">
+<title>Vệt nắng trên tay — Thi Âm</title>
+<style>
+:root{--ink:#352f2a;--muted:#887d70;--paper:#f4efe5;--line:#e5dccd}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+main{width:min(100%,760px);margin:0 auto;padding:clamp(20px,5vw,56px) 22px 64px}
+header{text-align:center;margin-bottom:34px}
+.kicker{font-family:system-ui,sans-serif;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+h1{font-weight:normal;letter-spacing:.06em;font-size:clamp(25px,6vw,36px);line-height:1.4;margin:12px 0 8px}
+.subtitle{color:var(--muted);font-style:italic;font-size:15px}
+.cover{display:block;width:min(100%,620px);height:auto;margin:26px auto 22px;border-radius:3px;box-shadow:0 12px 35px rgba(47,56,49,.10)}
+.player{text-align:center;margin:38px auto 46px}
+.play-button{width:96px;height:96px;border:0;border-radius:50%;background:#9b8066;color:#fff;display:inline-flex;align-items:center;justify-content:center;font:38px/1 system-ui,sans-serif;cursor:pointer;box-shadow:0 8px 22px rgba(47,56,49,.12)}
+.play-button:focus-visible{outline:3px solid #685344;outline-offset:4px}
+.poem{text-align:center;font-size:clamp(18px,4.4vw,23px);line-height:1.95;letter-spacing:.01em;font-style:italic;color:#51443d}
+.stanza{margin:0 0 2.2em;white-space:pre-line}
+.stanza:last-child{margin-bottom:0}
+.back-link{display:block;text-align:center;margin:34px auto;color:#8a7162;text-decoration:none;font-size:15px}
+.back-link:hover{text-decoration:underline}
+footer{margin-top:54px;text-align:center;color:var(--muted);font-size:12px;letter-spacing:.12em}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="kicker">Thi Âm · KHU VƯỜN TÂM THỨC</div>
+<h1>VỆT NẮNG TRÊN TAY</h1>
+<div class="subtitle">— Giữa hai thế giới —</div>
+</header>
+<img alt="Bìa Thi Âm — Vệt nắng trên tay" class="cover" src="vet-nang-tren-tay-cover.jpg">
+<div class="player">
+<button class="play-button" id="playButton" aria-label="Phát nhạc">▶</button>
+<video id="songVideo" playsinline preload="metadata" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;left:-10px">
+<source src="Vet-nang-tren-tay.mp4" type="video/mp4">
+</video>
+</div>
+<div class="poem">
+<div class="stanza">Bình minh nói với tôi về nhận thức
+Hãy uống những bầu si ngây ngất
+Cho tan biến trong sóng chiều mờ nhạt
+Mang biển về trên hơi thở da thịt</div>
+<div class="stanza">Những hạt nắng, những làn gió mặn
+Như kẻ phong lưu lạc bước giữa rừng
+Gõ cửa từng chiếc lá chưa thức dậy
+Hỏi thăm giấc mơ còn ngái ngủ trong sương</div>
+<div class="stanza">Tôi đã đi qua bao con sóng chiều
+Tưởng tan vào đó là thôi nhớ thôi đau
+Mà biển vẫn theo về trong lồng ngực
+Mặn từng nhịp thở, mặn cả lời chào</div>
+<div class="stanza">Hôm qua bình minh
+Lại nói với tôi về sự cô đơn</div>
+<div class="stanza">Hôm nay bình minh không nói nữa
+Chỉ đặt vào tay tôi một vệt nắng
+Như nhắc cô đơn là căn nhà rộng
+Để nhận thức tự mở cửa đi vào</div>
+</div>
+<a class="back-link" href="index.html">♫ Về Thi Âm</a>
+<footer>— Khu Vườn Tâm Thức —</footer>
+</main>
+<script>
+const audio=document.getElementById('songVideo'),button=document.getElementById('playButton');
+button.addEventListener('click',async()=>{
+ if(audio.paused){
+  try{await audio.play();button.textContent='Ⅱ';button.setAttribute('aria-label','Tạm dừng')}
+  catch(e){button.textContent='▶'}
+ }else{
+  audio.pause();button.textContent='▶';button.setAttribute('aria-label','Phát nhạc')
+ }
+});
+audio.addEventListener('ended',()=>{button.textContent='▶';button.setAttribute('aria-label','Phát nhạc')});
+</script>
+</body>
+</html>
