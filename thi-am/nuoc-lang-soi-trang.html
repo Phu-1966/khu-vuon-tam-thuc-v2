@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#eee8dc">
+<title>Nước lặng soi trăng — Thi Âm</title>
+<style>
+:root{--ink:#352f2a;--muted:#887d70;--paper:#f4efe5;--line:#e5dccd}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+main{width:min(100%,760px);margin:0 auto;padding:clamp(20px,5vw,56px) 22px 64px}
+header{text-align:center;margin-bottom:34px}
+.kicker{font-family:system-ui,sans-serif;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+h1{font-weight:normal;letter-spacing:.06em;font-size:clamp(25px,6vw,36px);line-height:1.4;margin:12px 0 8px}
+.subtitle{color:var(--muted);font-style:italic;font-size:15px}
+.cover{display:block;width:min(100%,620px);height:auto;margin:26px auto 22px;border-radius:3px;box-shadow:0 12px 35px rgba(47,56,49,.10)}
+.player{text-align:center;margin:38px auto 46px}
+.play-button{width:96px;height:96px;border:0;border-radius:50%;background:#9b8066;color:#fff;display:inline-flex;align-items:center;justify-content:center;font:38px/1 system-ui,sans-serif;cursor:pointer;box-shadow:0 8px 22px rgba(47,56,49,.12)}
+.play-button:focus-visible{outline:3px solid #685344;outline-offset:4px}
+.poem{text-align:center;font-size:clamp(18px,4.4vw,23px);line-height:1.95;letter-spacing:.01em;font-style:italic;color:#51443d}
+.stanza{margin:0 0 2.2em;white-space:pre-line}
+.stanza:last-child{margin-bottom:0}
+.back-link{display:block;text-align:center;margin:34px auto;color:#8a7162;text-decoration:none;font-size:15px}
+.back-link:hover{text-decoration:underline}
+footer{margin-top:54px;text-align:center;color:var(--muted);font-size:12px;letter-spacing:.12em}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="kicker">Thi Âm · KHU VƯỜN TÂM THỨC</div>
+<h1>NƯỚC LẶNG SOI TRĂNG</h1>
+<div class="subtitle">— Trích từ sách GIỮA HAI THẾ GIỚI —</div>
+</header>
+<img alt="Bìa Thi Âm — Nước lặng soi trăng" class="cover" src="nuoc-lang-soi-trang-cover.jpg">
+<div class="player">
+<button class="play-button" id="playButton" aria-label="Phát nhạc">▶</button>
+<video id="songVideo" playsinline preload="metadata" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;left:-10px">
+<source src="Nuoc-lang-soi-trang.mp4" type="video/mp4">
+</video>
+</div>
+<div class="poem">
+<div class="stanza">Và khuôn mặt giấc mơ em ấp ủ
+Đã hằn bao vết nhầu trang giấy
+Như cánh rừng
+Sau nét cười tươi tắn
+Dấu vết những cơn giông
+Những cơn sóng triều dâng mê dại
+Nơi ngọn nước ngất cao
+Bất ngờ đổ ngã tan thành bọt
+Và nếu em yêu thương tha thiết
+Em sẽ lại nhận ra em.</div>
+<div class="stanza">Cứ để sóng xóa đi những vết chân dã tràng
+Và thời gian gói gém bớt u sầu
+Nhờ gió chuyên chở đi xa</div>
+<div class="stanza">Vết thương lòng không mau lành như vết đau xác thịt
+Chỉ nỗi đau này khỏa lấp nỗi đau kia</div>
+<div class="stanza">Gầu đã múc đầy trăng mà vẫn đổ đi
+Căng hết buồm lên trong cơn lôć thuyền càng dễ lật
+Sóng không từ cho đôi tay thấm mệt
+Chẳng lẽ nào một phút buông trôi</div>
+</div>
+<a class="back-link" href="index.html">♫ Về Thi Âm</a>
+<footer>— Khu Vườn Tâm Thức —</footer>
+</main>
+<script>
+const audio=document.getElementById('songVideo'),button=document.getElementById('playButton');
+button.addEventListener('click',async()=>{
+ if(audio.paused){
+  try{await audio.play();button.textContent='Ⅱ';button.setAttribute('aria-label','Tạm dừng')}
+  catch(e){button.textContent='▶'}
+ }else{
+  audio.pause();button.textContent='▶';button.setAttribute('aria-label','Phát nhạc')
+ }
+});
+audio.addEventListener('ended',()=>{button.textContent='▶';button.setAttribute('aria-label','Phát nhạc')});
+</script>
+</body>
+</html>
