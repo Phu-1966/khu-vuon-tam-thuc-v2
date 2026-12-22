@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#eee8dc">
+<title>Buông tay nhẹ tênh — Thi Âm</title>
+<style>
+:root{--ink:#352f2a;--muted:#887d70;--paper:#f4efe5;--line:#e5dccd}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+main{width:min(100%,760px);margin:0 auto;padding:clamp(20px,5vw,56px) 22px 64px}
+header{text-align:center;margin-bottom:34px}
+.kicker{font-family:system-ui,sans-serif;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+h1{font-weight:normal;letter-spacing:.06em;font-size:clamp(25px,6vw,36px);line-height:1.4;margin:12px 0 8px}
+.subtitle{color:var(--muted);font-style:italic;font-size:15px}
+.cover{display:block;width:min(100%,620px);height:auto;margin:26px auto 22px;border-radius:3px;box-shadow:0 12px 35px rgba(47,56,49,.10)}
+.player{text-align:center;margin:38px auto 46px}
+.play-button{width:96px;height:96px;border:0;border-radius:50%;background:#9b8066;color:#fff;display:inline-flex;align-items:center;justify-content:center;font:38px/1 system-ui,sans-serif;cursor:pointer;box-shadow:0 8px 22px rgba(47,56,49,.12)}
+.play-button:focus-visible{outline:3px solid #685344;outline-offset:4px}
+.book-source{text-align:center;max-width:620px;margin:0 auto 30px;font-size:clamp(15px,3.8vw,18px);line-height:1.85;font-style:normal;letter-spacing:.01em;color:#6d6258}.book-name{display:block;margin-bottom:10px;font-style:normal;font-size:.9em;letter-spacing:.04em;color:#887d70}.poem{text-align:center;font-size:clamp(18px,4.4vw,23px);line-height:1.95;letter-spacing:.01em;font-style:italic;color:#51443d}
+.stanza{margin:0 0 2.2em;white-space:pre-line}
+.stanza:last-child{margin-bottom:0}
+.back-link{display:block;text-align:center;margin:34px auto;color:#8a7162;text-decoration:none;font-size:15px}
+.back-link:hover{text-decoration:underline}
+footer{margin-top:54px;text-align:center;color:var(--muted);font-size:12px;letter-spacing:.12em}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="kicker">Thi Âm · KHU VƯỜN TÂM THỨC</div>
+<h1>BUÔNG TAY NHẸ TÊNH</h1>
+<div class="subtitle">— KHU VƯỜN TÂM THỨC —</div>
+</header>
+<img alt="Bìa Thi Âm — Buông tay nhẹ tênh" class="cover" src="buong-tay-nhe-tenh-cover.jpeg">
+<div class="player">
+<button class="play-button" id="playButton" aria-label="Phát nhạc">▶</button>
+<video id="songVideo" playsinline preload="metadata" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;left:-10px">
+<source src="Buong-tay-nhe-tenh.mp4" type="video/mp4">
+</video>
+</div>
+<div class="book-source">
+<span class="book-name">Trích từ cuốn sách <em>Kiêu hãnh và mỉm cười</em></span>
+Một lát cắt âm nhạc từ Kiêu hãnh và mỉm cười — nơi dốc đá và khu vườn không còn là nơi phải gồng mình sửa cho đúng, chỉ còn nhịp thở và một nụ cười rất khẽ.
+</div>
+<div class="poem">
+<div class="stanza">Dốc đá cao, bàn tay chai sần
+Đẩy lên rồi lại lăn về chân
+Bao nhiêu lần mỏi gối chồn vai
+Mà vẫn bước qua ngày vô tận.</div>
+<div class="stanza">Vườn nhỏ thôi, sớm chiều bâng khuâng
+Giữ cho xanh, sợ mình chưa đủ
+Một lá úa, một cơn giông
+Cũng làm lòng dấy lên tự sự.</div>
+<div class="stanza">Rồi một trưa nắng nhạt dần
+Bỗng nghe im tiếng phân vân
+Không ta, mây vẫn trôi ngang
+Đất vẫn thở, gió vẫn sang.</div>
+<div class="stanza">Đá cứ lăn, vườn cứ xanh
+Ta không cần gồng cho vừa mắt ai
+Buông tay rồi, nghe lòng nhẹ tênh
+Kiêu hãnh mỉm cười… qua ngày dài.</div>
+<div class="stanza">Mưa vẫn rơi, dốc vẫn dài
+Chẳng ai cần gánh cả bầu trời
+Thở một hơi, tan khoảng cách
+Ở đây rồi, đâu cần giải thích.</div>
+<div class="stanza">Đá cứ lăn, vườn cứ xanh
+Ta không cần gồng cho vừa mắt ai
+Buông tay rồi, nghe lòng nhẹ tênh
+Kiêu hãnh mỉm cười… giữa ban mai.</div>
+<div class="stanza">Vườn vẫn xanh, dốc vẫn dài
+Một nụ cười… không của ai
+Trôi đi, trôi lại.
+Nhẹ thôi…</div>
+</div>
+<a class="back-link" href="index.html">♫ Về Thi Âm</a>
+<footer>— Khu Vườn Tâm Thức —</footer>
+</main>
+<script>
+const audio=document.getElementById('songVideo'),button=document.getElementById('playButton');
+button.addEventListener('click',async()=>{
+ if(audio.paused){
+  try{await audio.play();button.textContent='Ⅱ';button.setAttribute('aria-label','Tạm dừng')}
+  catch(e){button.textContent='▶'}
+ }else{
+  audio.pause();button.textContent='▶';button.setAttribute('aria-label','Phát nhạc')
+ }
+});
+audio.addEventListener('ended',()=>{button.textContent='▶';button.setAttribute('aria-label','Phát nhạc')});
+</script>
+</body>
+</html>
