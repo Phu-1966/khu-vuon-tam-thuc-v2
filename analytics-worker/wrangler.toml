@@ -1,0 +1,13 @@
+
+
+name = "vuon-tam-thuc-analytics"
+
+main = "worker.js"
+
+compatibility_date = "2026-12-24"
+
+[[analytics_engine_datasets]]
+
+binding = "GARDEN_ANALYTICS"
+
+dataset = "vuon_tam_thuc_events"
