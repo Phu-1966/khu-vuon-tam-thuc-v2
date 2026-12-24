@@ -1,5 +1,6 @@
 
 
+
 const ALLOWED_ORIGINS = new Set([
 
   "https://khuvuontamthuc.com",
@@ -128,11 +129,11 @@ export default {
 
     }
 
-    if (!env.GARDEN_EVENTS) {
+    if (!env.GARDEN_ANALYTICS) {
 
       return makeResponse({
 
-        error: "Analytics Engine binding GARDEN_EVENTS is not configured."
+        error: "Analytics Engine binding GARDEN_ANALYTICS is not configured."
 
       }, 503, origin);
 
@@ -166,7 +167,7 @@ export default {
 
     try {
 
-      env.GARDEN_EVENTS.writeDataPoint({
+      env.GARDEN_ANALYTICS.writeDataPoint({
 
         blobs: [event, path, title, section],
 
