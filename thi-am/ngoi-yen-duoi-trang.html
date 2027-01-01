@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#eee8dc">
+<title>Ngồi Yên Với Trăng — Thi Âm</title>
+<style>
+:root{--ink:#352f2a;--muted:#887d70;--paper:#f4efe5}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+main{width:min(100%,760px);margin:0 auto;padding:clamp(20px,5vw,56px) 22px 64px}
+header{text-align:center;margin-bottom:30px}
+.kicker{font-family:system-ui,sans-serif;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+h1{font-weight:normal;letter-spacing:.055em;font-size:clamp(27px,6vw,38px);line-height:1.35;margin:13px 0 8px}
+.subtitle{color:var(--muted);font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.16em}
+.cover{display:block;width:min(100%,620px);height:auto;margin:26px auto 22px;border-radius:3px;box-shadow:0 12px 35px rgba(47,56,49,.10)}
+.player{text-align:center;margin:34px auto 42px}
+.play-button{width:88px;height:88px;border:0;border-radius:50%;background:#9b8066;color:#fff;display:inline-flex;align-items:center;justify-content:center;font:34px/1 system-ui,sans-serif;cursor:pointer;box-shadow:0 8px 22px rgba(47,56,49,.12)}
+.play-button:focus-visible{outline:3px solid #685344;outline-offset:4px}
+.book-source{text-align:center;max-width:620px;margin:0 auto 18px;font-size:clamp(15px,3.8vw,18px);line-height:1.85;font-style:normal;letter-spacing:.01em;color:#6d6258}
+.book-name{display:block;margin-bottom:8px;font-style:normal;font-size:.9em;letter-spacing:.04em;color:#887d70}
+.prelude{text-align:center;max-width:600px;margin:0 auto 38px;font-size:clamp(15px,3.7vw,18px);line-height:1.9;font-style:normal;color:#6d6258}
+.poem{text-align:center;font-size:clamp(18px,4.4vw,23px);line-height:1.95;letter-spacing:.01em;font-style:italic;color:#51443d}
+.stanza{margin:0 0 2.15em;white-space:pre-line}
+.stanza:last-child{margin-bottom:0}
+.back-link{display:block;text-align:center;margin:36px auto;color:#8a7162;text-decoration:none;font-size:15px}
+.back-link:hover{text-decoration:underline}
+footer{margin-top:54px;text-align:center;color:var(--muted);font-size:12px;letter-spacing:.12em}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="kicker">Thi Âm · KHU VƯỜN TÂM THỨC</div>
+<h1>NGỒI YÊN VỚI TRĂNG</h1>
+<div class="subtitle">THI ÂM · HẢO PHẠM</div>
+</header>
+
+<img alt="Bìa Thi Âm — Ngồi Yên Với Trăng" class="cover" src="ngoi-yen-duoi-trang-cover.webp">
+
+<div class="player">
+<button class="play-button" id="playButton" aria-label="Phát nhạc">▶</button>
+<video id="songVideo" playsinline preload="metadata" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;left:-10px">
+<source src="Ngoi-yen-duoi-trang.mp4" type="video/mp4">
+</video>
+</div>
+
+<div class="book-source">
+<span class="book-name">Rút ra từ cuốn sách <em>Pho tượng và những tờ lịch</em></span>
+</div>
+
+<div class="prelude">Một tờ lịch rơi xuống mỗi sáng, mang theo những câu chữ rất đúng mà ta thường bỏ lại sau lưng. Pho tượng ngồi trên tờ lịch giữ lại khoảnh khắc ấy — không giảng giải, chỉ để tiếng nước sôi và vệt nắng tự nói phần còn lại.</div>
+
+<div class="poem">
+<div class="stanza">Mỗi sáng một bàn tay đưa lên
+Xé xuống một ngày rất mỏng
+Dưới con số là một câu hay
+Sống chậm biết đủ buông đi
+Câu nào cũng đúng
+Đọc xong mình gật đầu
+Rồi vội dắt xe ra ngõ
+Bỏ câu ấy lại sau lưng</div>
+
+<div class="stanza">Trên đốc lịch pho tượng nhỏ
+Chẳng nhắc ai điều gì
+Không khen câu này phải
+Không thêm một câu hay
+Lời như ngón tay chỉ trăng
+Thấy trăng rồi thì thôi chỉ
+Pho tượng không chỉ nữa
+Chỉ ngồi yên với trăng</div>
+
+<div class="stanza">Mình hỏi sống là gì
+Tượng ngồi nghe không đáp
+Câu hỏi quanh quẩn mãi
+Mỏi rồi cũng nằm yên</div>
+
+<div class="stanza">Trên đốc lịch pho tượng nhỏ
+Chẳng nhắc ai điều gì
+Không khen câu này phải
+Không thêm một câu hay
+Lời như ngón tay chỉ trăng
+Thấy trăng rồi thì thôi chỉ
+Pho tượng không chỉ nữa
+Chỉ ngồi yên với trăng</div>
+
+<div class="stanza">Trên đốc lịch pho tượng nhỏ
+Chẳng nhắc ai điều gì
+Không khen câu này phải
+Không thêm một câu hay
+Lời như ngón tay chỉ trăng
+Thấy trăng rồi thì thôi chỉ
+Pho tượng không chỉ nữa
+Chỉ ngồi yên với trăng</div>
+
+<div class="stanza">Còn lại tiếng nước sôi
+Vệt nắng bò trên nền gạch
+Điều mình tìm bấy lâu
+Vẫn ở đó chờ mình ngồi xuống
+(Chờ mình ngồi xuống)</div>
+</div>
+
+<a class="back-link" href="index.html">♫ Về Thi Âm</a>
+<footer>— Khu Vườn Tâm Thức —</footer>
+</main>
+<script>
+const audio=document.getElementById('songVideo');
+const button=document.getElementById('playButton');
+button.addEventListener('click',async()=>{
+ if(audio.paused){
+  try{await audio.play();button.textContent='Ⅱ';button.setAttribute('aria-label','Tạm dừng')}
+  catch(e){button.textContent='▶'}
+ }else{
+  audio.pause();button.textContent='▶';button.setAttribute('aria-label','Phát nhạc')
+ }
+});
+audio.addEventListener('ended',()=>{button.textContent='▶';button.setAttribute('aria-label','Phát nhạc')});
+</script>
+</body>
+</html>
